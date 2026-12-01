@@ -1,0 +1,6 @@
+{
+  "name": "오리온 스윙칩 간장치킨맛 재출시",
+  "description": "10,000건의 재출시 요청과 누적 1,000만 봉의 신화, 오리온 스윙칩 간장치킨맛 공식 재출시 프로모션 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
