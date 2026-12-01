@@ -32,13 +32,20 @@ export interface StoreItem {
   officialUrl: string;
 }
 
+const BASE_URL = import.meta.env.BASE_URL;
+
+function withBase(path: string): string {
+  const normalizedBase = BASE_URL.endsWith('/') ? BASE_URL : `${BASE_URL}/`;
+  return `${normalizedBase}${path.replace(/^\/+/, '')}`;
+}
+
 export const HERO_ASSET = {
-  src: '/assets/aistudio/IMG_5431_5df5938e.jpeg',
+  src: withBase('/assets/aistudio/IMG_5431_5df5938e.jpeg'),
   alt: '오리온 스윙칩 간장치킨맛 60g 실제 제품 패키지 전면 사진',
 };
 
 export const CHARACTER_BADGE_ASSET = {
-  src: '/assets/aistudio/IMG_5523_1525e396.jpeg',
+  src: withBase('/assets/aistudio/IMG_5523_1525e396.jpeg'),
   alt: '환상콤비 간장치킨맛 닭다리와 감자칩 캐릭터 원형 스티커 배지',
 };
 
@@ -64,7 +71,7 @@ export const FLAVOR_SECRETS: FlavorSecretItem[] = [
     description:
       '100% 생감자를 일반 감자칩보다 훨씬 두툼하게 썰어내어, 첫 입에 묵직하게 부서지는 경쾌한 바삭함과 씹을수록 깊어지는 생감자 본연의 고소함을 그대로 담아냈습니다.',
     highlightNote: '생감자 100% 원물 슬라이스 · 도톰한 컷팅으로 완성한 식감',
-    imageSrc: '/assets/aistudio/IMG_5525_28ea2a79.jpeg',
+    imageSrc: withBase('/assets/aistudio/IMG_5525_28ea2a79.jpeg'),
     imageAlt: '두꺼운 100% 생감자칩과 일반 얇은 감자칩 단면 비교 사진',
     imagePosition: 'left',
   },
@@ -76,7 +83,7 @@ export const FLAVOR_SECRETS: FlavorSecretItem[] = [
     description:
       '스윙칩만의 깊고 선명한 물결모양 굴곡(스윙칩 엣지) 사이사이에 간장치킨 시즈닝이 촘촘하게 배어들어, 어느 조각을 집어도 짭조름하고 달콤한 감칠맛이 균일하게 유지됩니다.',
     highlightNote: '깊은 물결 굴곡 설계 · 굴곡마다 빈틈없이 채운 시즈닝 밸런스',
-    imageSrc: '/src/assets/images/wavy_chip_ridge_macro_1795498816528.jpg',
+    imageSrc: withBase('/src/assets/images/wavy_chip_ridge_macro_1795498816528.jpg'),
     imageAlt: '깊은 물결 굴곡 사이사이에 간장치킨 양념이 배어든 스윙칩 매크로 사진',
     imagePosition: 'right',
   },
@@ -88,7 +95,7 @@ export const FLAVOR_SECRETS: FlavorSecretItem[] = [
     description:
       '바삭하고 두꺼운 생감자칩과 스윙칩만의 물결모양 굴곡에 진한 풍미의 간장치킨 양념이 배어 있어 절묘한 조화를 이루고 있습니다. 오리온은 실제 치킨 프랜차이즈 매장에서 사용된 간장치킨 양념들을 분석해 특유의 풍미를 살려내는 등 기존 스낵에서 볼 수 없었던 새로운 맛을 만들었습니다.',
     highlightNote: '치킨 프랜차이즈 간장 양념 정밀 분석 · 단짠 마늘간장 감칠맛 구현',
-    imageSrc: '/assets/aistudio/IMG_5524_ec086459.jpeg',
+    imageSrc: withBase('/assets/aistudio/IMG_5524_ec086459.jpeg'),
     imageAlt: '간장치킨 양념 분석 노트와 팬 위 간장치킨 및 물결 생감자칩 페어링 사진',
     imagePosition: 'left',
   },
