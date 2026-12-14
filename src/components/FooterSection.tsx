@@ -79,6 +79,62 @@ export function FooterSection() {
             © ORION Corp. All rights reserved.
           </p>
         </div>
+
+        {/* Credits */}
+        <section
+          id="credits"
+          aria-labelledby="credits-heading"
+          className="pt-8 border-t border-[#FAF4EB]/10 space-y-4"
+        >
+          <h3
+            id="credits-heading"
+            className="text-base font-bold text-[#FAF4EB]"
+          >
+            Credits
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm leading-relaxed">
+            <div className="p-5 rounded-xl bg-[#22140B] border border-[#FAF4EB]/10 space-y-2">
+              <h4 className="font-bold text-[#FBC02D]">내가 한 일</h4>
+              <p className="text-[#D7C5B3]/90">
+                오리온 스윙칩 간장치킨맛 재출시 주제 선정, 공식 패키지 사진 업스케일링 적용, Google AI Studio·Tripo AI 직접 실행 및 파일 업로드, 결과 화면 점검(뒷면 민무늬·조각 겹침·질감 어색함 확인), 부자연스러운 수정본 되돌리기 및 버전 전환 검수
+              </p>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#22140B] border border-[#FAF4EB]/10 space-y-2">
+              <h4 className="font-bold text-[#FBC02D]">AI가 한 일</h4>
+              <ul className="space-y-1.5 text-[#D7C5B3]/90">
+                <li>
+                  · <span className="font-semibold text-[#FAF4EB]">Gemini</span>: 기획안 초안 구성, 프롬프트 문장 작성·수정안 제안, Credits 문구 초안 작성
+                </li>
+                <li>
+                  · <span className="font-semibold text-[#FAF4EB]">Google AI Studio(바이브코딩)</span>: 웹페이지 프로토타입 코드 구현, Three.js 코드 기반 3D 감자칩 제작, 버전 전환 스위치 연결
+                </li>
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#22140B] border border-[#FAF4EB]/10 space-y-2">
+              <h4 className="font-bold text-[#FBC02D]">AI 생성·보정 표시</h4>
+              <ul className="space-y-1.5 text-[#D7C5B3]/90">
+                <li>
+                  · <span className="font-semibold text-[#FAF4EB]">봉지 패키지 사진</span>: 오리온 공식 제품 사진에 AI 업스케일링 적용
+                </li>
+                <li>
+                  · <span className="font-semibold text-[#FAF4EB]">그 외 제품·연출 이미지</span>: Gemini로 생성 (실제 제품 사진이 아닌 이해를 돕기 위한 생성 이미지입니다)
+                </li>
+                <li>
+                  · <span className="font-semibold text-[#FAF4EB]">3D 모델 (&quot;비결 02&quot; 3D 모델링 버전)</span>: Tripo AI로 생성 (무료 플랜, 공개·비상업 조건)
+                </li>
+              </ul>
+            </div>
+
+            <div className="p-5 rounded-xl bg-[#22140B] border border-[#FAF4EB]/10 space-y-2">
+              <h4 className="font-bold text-[#FBC02D]">원본 출처</h4>
+              <p className="text-[#D7C5B3]/90">
+                오리온 스윙칩 간장치킨맛 공식 제품 패키지 사진 및 제품명·표기 정보 (저작권은 원저작권자에 있으며, 비공식 재출시 소개 과제용 프로토타입)
+              </p>
+            </div>
+          </div>
+        </section>
       </div>
     </footer>
   );

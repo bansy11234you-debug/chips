@@ -1,6 +1,7 @@
 import { ArrowDown } from 'lucide-react';
 import { FLAVOR_SECRETS } from '../data/campaignData';
 import { ResilientImage } from './ResilientImage';
+import { SwingChip3DViewer } from './SwingChip3DViewer';
 
 export function FlavorSecretsSection() {
   return (
@@ -38,14 +39,18 @@ export function FlavorSecretsSection() {
                     isImageRight ? 'lg:order-2' : 'lg:order-1'
                   }`}
                 >
-                  <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden bg-[#1D1008] ring-1 ring-[#FAF4EB]/10 shadow-[0_18px_45px_rgba(0,0,0,0.45)]">
-                    <ResilientImage
-                      src={secret.imageSrc}
-                      alt={secret.imageAlt}
-                      fallbackLabel={secret.title}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  {secret.id === 'secret-2' ? (
+                    <SwingChip3DViewer />
+                  ) : (
+                    <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden bg-[#1D1008] ring-1 ring-[#FAF4EB]/10 shadow-[0_18px_45px_rgba(0,0,0,0.45)]">
+                      <ResilientImage
+                        src={secret.imageSrc}
+                        alt={secret.imageAlt}
+                        fallbackLabel={secret.title}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  )}
                 </div>
 
                 <div

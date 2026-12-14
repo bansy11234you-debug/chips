@@ -25,7 +25,7 @@ export function HeroSection() {
       </svg>
 
       <div className="relative z-10 flex-1 w-full max-w-4xl mx-auto flex flex-col items-center justify-center text-center py-4 sm:py-6">
-        <div className="relative w-full max-w-[280px] sm:max-w-[330px] lg:max-w-[365px] mb-7 sm:mb-8">
+        <div className="relative w-full max-w-[280px] sm:max-w-[330px] lg:max-w-[365px] mb-3">
           {/* Grounded surface contact shadow */}
           <div
             aria-hidden="true"
@@ -49,7 +49,7 @@ export function HeroSection() {
                 src={HERO_ASSET.src}
                 alt={HERO_ASSET.alt}
                 loading="eager"
-                fallbackLabel="오리온 스윙칩 간장치킨맛 60g 패키지"
+                fallbackLabel="오리온 스윙칩 간장치킨맛 공식 패키지 사진 (AI 업스케일링)"
                 className="w-full h-full object-contain scale-[1.005]"
               />
               {/* Soft vignette around bottom & outer edge so bright bottom studio table reflects warmly into dark wood */}
@@ -60,6 +60,10 @@ export function HeroSection() {
             </div>
           </div>
         </div>
+
+        <p className="mb-5 sm:mb-6 text-[11px] sm:text-xs text-[#D7C5B3]/75 leading-relaxed max-w-md">
+          출처: 오리온 스윙칩 간장치킨맛 공식 제품 사진 (AI 업스케일링 보정, 작은 표기 글씨는 보정 과정에서 일부 뭉개짐)
+        </p>
 
         <h1
           className="font-display font-black tracking-tight text-[#FAF4EB] leading-[1.18]"

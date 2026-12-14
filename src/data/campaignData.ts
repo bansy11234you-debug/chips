@@ -41,7 +41,7 @@ function withBase(path: string): string {
 
 export const HERO_ASSET = {
   src: withBase('/assets/aistudio/IMG_5431_5df5938e.jpeg'),
-  alt: '오리온 스윙칩 간장치킨맛 60g 실제 제품 패키지 전면 사진',
+  alt: '오리온 스윙칩 간장치킨맛 공식 패키지 사진 (AI 업스케일링)',
 };
 
 export const CHARACTER_BADGE_ASSET = {
